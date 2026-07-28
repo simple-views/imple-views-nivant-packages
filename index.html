@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nivant Agro Packages</title>
+    <style>
+        :root {
+            --primary-color: #2e7d32; /* Forest Green */
+            --bg-color: #f4f7f4;
+            --card-bg: #ffffff;
+            --text-main: #2d3748;
+            --text-muted: #4a5568;
+            --accent-color: #d32f2f; /* Highlight Red */
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px 15px;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        /* --- Logo Styles --- */
+        .brand-logo {
+            max-width: 100%;
+            width: 280px; 
+            height: auto;
+            margin: 0 auto 5px auto;
+            display: block;
+        }
+
+        .founder-name {
+            font-size: 22px;
+            color: var(--text-main);
+            margin-top: 0;
+            margin-bottom: 25px;
+            font-weight: 500;
+        }
+        /* ------------------- */
+
+        .header h1 {
+            color: var(--primary-color);
+            font-size: 26px;
+            margin-bottom: 10px;
+        }
+
+        .header p {
+            color: var(--text-muted);
+            font-size: 15px;
+        }
+
+        /* --- Bouncing Scroll Arrow --- */
+        .scroll-indicator {
+            text-align: center;
+            color: var(--primary-color);
+            font-weight: bold;
+            margin-top: 15px;
+            font-size: 16px;
+            animation: bounce 2s infinite;
+        }
+
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+            40% { transform: translateY(-8px); }
+            60% { transform: translateY(-4px); }
+        }
+        /* ----------------------------- */
+
+        .package-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border-radius: 12px;
+            padding: 24px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+            border-top: 5px solid var(--primary-color);
+            transition: transform 0.2s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-2px);
+        }
+
+        .badge {
+            background: #e8f5e9;
+            color: var(--primary-color);
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 13px;
+            font-weight: 700;
+            display: inline-block;
+            margin-bottom: 15px;
+            letter-spacing: 0.5px;
+        }
+
+        .card-title {
+            margin: 0 0 10px 0;
+            font-size: 20px;
+            color: var(--primary-color);
+        }
+
+        .price-box {
+            background: #f8faf8;
+            padding: 12px 15px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            border-left: 4px solid var(--accent-color);
+        }
+
+        .price {
+            font-size: 22px;
+            font-weight: bold;
+            color: var(--accent-color);
+            margin: 0;
+        }
+
+        .price span {
+            font-size: 14px;
+            color: var(--text-muted);
+            font-weight: normal;
+        }
+
+        .details-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .details-list li {
+            padding-left: 28px;
+            position: relative;
+            margin-bottom: 12px;
+            font-size: 15px;
+            color: var(--text-muted);
+        }
+
+        .details-list li::before {
+            content: '✔️';
+            position: absolute;
+            left: 0;
+            top: 1px;
+            font-size: 14px;
+        }
+
+        .details-list li strong {
+            color: var(--text-main);
+        }
+
+        .notes-section {
+            margin-top: 35px;
+            background: #fff8e1;
+            border-left: 5px solid #ffb300;
+            padding: 20px;
+            border-radius: 8px;
+            color: #795548;
+        }
+
+        .notes-section h3 {
+            margin: 0 0 10px 0;
+            font-size: 16px;
+            color: #ff8f00;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .notes-section p {
+            margin: 5px 0;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Header Section -->
+        <div class="header">
+            <!-- Client Logo Added Here -->
+            <img src="image_15b660.jpg" alt="Nivant Agro Logo" class="brand-logo">
+            <h2 class="founder-name">Ajay Madane</h2>
+
+            <h1>🌿 Resort Packages</h1>
+            <p>Nivant Agro offers Day Packages and Overnight Stay Packages. <strong>All packages include complimentary activities.</strong></p>
+            
+            <!-- Bouncing text added here -->
+            <div class="scroll-indicator">
+                👇 Scroll down to explore
+            </div>
+        </div>
+
+        <!-- Packages List -->
+        <div class="package-grid">
+            
+            <!-- Package 1 -->
+            <div class="card">
+                <span class="badge">DAY OUTING</span>
+                <h2 class="card-title">1. Day Package</h2>
+                <div class="price-box">
+                    <p class="price">₹1,200 <span>per person</span></p>
+                </div>
+                <ul class="details-list">
+                    <li><strong>Timing:</strong> Morning 9:00 AM to Evening 5:00 PM</li>
+                    <li><strong>Food Included:</strong> Veg. food (Includes Breakfast for 1 day, Unlimited Lunch & Dinner & High Tea).</li>
+                </ul>
+            </div>
+
+            <!-- Package 2 -->
+            <div class="card">
+                <span class="badge">OVERNIGHT STAY</span>
+                <h2 class="card-title">2. Overnight Stay (Non-AC)</h2>
+                <div class="price-box">
+                    <p class="price">₹2,250 <span>per person</span></p>
+                </div>
+                <ul class="details-list">
+                    <li><strong>Duration:</strong> Morning to Next Day Morning</li>
+                    <li><strong>Accommodation:</strong> Non-AC Room (Inclusive of Lodging & Boarding)</li>
+                    <li><strong>Food Included:</strong> Veg. food (Includes Breakfast for 1 day, Unlimited Lunch & Dinner & High tea).</li>
+                </ul>
+            </div>
+
+            <!-- Package 3 -->
+            <div class="card">
+                <span class="badge">PREMIUM OVERNIGHT</span>
+                <h2 class="card-title">3. Overnight Stay (AC)</h2>
+                <div class="price-box">
+                    <p class="price">₹2,900 <span>per person</span></p>
+                </div>
+                <ul class="details-list">
+                    <li><strong>Duration:</strong> Morning to Next Day Morning</li>
+                    <li><strong>Accommodation:</strong> AC Room</li>
+                    <li><strong>Food Included:</strong> Veg. food (Includes Breakfast for 1 day, Unlimited Lunch & Dinner & High tea).</li>
+                </ul>
+            </div>
+
+        </div>
+
+        <!-- Important Notes -->
+        <div class="notes-section">
+            <h3>⚠️ Important Notes</h3>
+            <p>• For special Food arrangements can be done with extra charges and prior intimation.</p>
+            <p>• We don't have a refund policy on cancelling booking after receiving advance.</p>
+        </div>
+    </div>
+
+</body>
+</html>
